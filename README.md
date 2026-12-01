@@ -82,12 +82,7 @@ The Wiener filter at L = 15 (validation) raised PSNR from 20.06 dB to 25.22 dB.
 
 The classical classifier stays between 0.54 and 0.69 under every condition. The full table, including precision, recall, F1, CIs and the extra `restore_v2` and `restore+clahe` rows, is in `data/results.csv`.
 
-⚠️ *Insert figures (save them from the notebook with `plt.savefig`):*
-- `figures/accuracy_vs_blur.png`
-- `figures/blob_boxplot.png`
-- `figures/wrong_kernel.png`
-- `figures/confident_wrong.png`
-- `figures/pr_curve.png`
+
 
 ## 5. Memo to the city council
 
